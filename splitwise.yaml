@@ -19,6 +19,8 @@ info:
     # Third-Party SDKs
     The development community has built a number of unofficial, third-party SDKs for Splitwise in a variety of different languages.
 
+    - C# / .NET
+      - https://github.com/avolutions/splitwise-dotnet
     - Dart
       - https://github.com/srthkpthk/splitwise_api
     - Elixir
